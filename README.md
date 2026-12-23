@@ -1,6 +1,8 @@
 # Sunset Kart Grand Prix
 
-![make.fun](https://make.fun/badge.svg) ![offline](https://img.shields.io/badge/offline-single--file-blue) ![license](https://img.shields.io/badge/license-MIT-green)
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/fahaxk2511/sunset-kart-grand-prix/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/fahaxk2511/sunset-kart-grand-prix/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
 An original offline kart racer for the desktop browser: one sunset circuit, eight karts
 on the grid, item boxes, three laps, and a finish line to cross first.
